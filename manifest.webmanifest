@@ -1,0 +1,16 @@
+{
+  "name": "경우의 수",
+  "short_name": "경우의 수",
+  "description": "어떤 고민을 어떤 경우의 수로 견주어 결정했는지 쌓아 두고, 피클과 함께 다시 묻는 노트.",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F2F4F6",
+  "theme_color": "#F2F4F6",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
